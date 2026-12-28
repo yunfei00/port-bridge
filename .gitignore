@@ -8,3 +8,9 @@ build/
 .pytest_cache/
 .idea/
 .vscode/
+.venv-*/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/

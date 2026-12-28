@@ -3,3 +3,4 @@ PyVISA==1.16.2
 PyVISA-py==0.8.1
 PyInstaller==6.22.2
 pyinstaller-hooks-contrib==2026.7
+PyUSB>=1.2.1,<2
